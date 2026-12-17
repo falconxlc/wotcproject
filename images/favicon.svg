@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 70" role="img" aria-label="Windsor Oaks trees">
+<g fill="#056f59">
+<circle cx="30" cy="26" r="15"/><circle cx="17" cy="32" r="10"/><circle cx="43" cy="32" r="11"/><circle cx="26" cy="14" r="9"/><circle cx="38" cy="16" r="8"/>
+<circle cx="84" cy="24" r="16"/><circle cx="70" cy="31" r="10"/><circle cx="98" cy="30" r="11"/><circle cx="78" cy="12" r="9"/><circle cx="92" cy="14" r="8"/>
+</g>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round">
+<g stroke="#d9d3c4" stroke-width="3.2"><path d="M30 46V34M30 36l-8-8M30 36l8-8"/><path d="M84 52V38M84 40l-8-9M84 40l9-9"/></g>
+<g stroke="#4a2a22" stroke-width="4"><path d="M30 46v20"/><path d="M84 52v14"/></g>
+</g></svg>
